@@ -1,0 +1,7 @@
+{
+  "name": "Katha - Mahabharata Storyteller",
+  "description": "A real-time conversational voice experience where you can talk to a storyteller about the characters and situations of the Mahabharata using the Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
